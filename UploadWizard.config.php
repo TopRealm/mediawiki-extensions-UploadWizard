@@ -308,11 +308,75 @@ return [
 			'languageCodePrefix' => 'deed.',
 			'availableLanguages' => $uwCcAvailableLanguages
 		],
+		'cc-by-nc-sa-4.0' => [
+			'msg' => 'mwe-upwiz-license-cc-by-nc-sa-4.0-text',
+			'msgExplain' => 'mwe-upwiz-source-ownwork-cc-by-nc-sa-4.0-explain',
+			'icons' => [ 'cc-by', 'cc-nc', 'cc-sa' ],
+			'url' => '//creativecommons.org/licenses/by-nc-sa/4.0/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-nc-4.0' => [
+			'msg' => 'mwe-upwiz-license-cc-by-nc-4.0-text',
+			'msgExplain' => 'mwe-upwiz-source-ownwork-cc-by-nc-4.0-explain',
+			'icons' => [ 'cc-by', 'cc-nc' ],
+			'url' => '//creativecommons.org/licenses/by-nc/4.0/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-nd-4.0' => [
+			'msg' => 'mwe-upwiz-license-cc-by-nd-4.0-text',
+			'msgExplain' => 'mwe-upwiz-source-ownwork-cc-by-nd-4.0-explain',
+			'icons' => [ 'cc-by', 'cc-nd' ],
+			'url' => '//creativecommons.org/licenses/by-nd/4.0/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-nc-nd-4.0' => [
+			'msg' => 'mwe-upwiz-license-cc-by-nc-nd-4.0-text',
+			'msgExplain' => 'mwe-upwiz-source-ownwork-cc-by-nc-nd-4.0-explain',
+			'icons' => [ 'cc-by', 'cc-nc', 'cc-nd' ],
+			'url' => '//creativecommons.org/licenses/by-nc-nd/4.0/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
 		'cc-by-sa-3.0' => [
 			'msg' => 'mwe-upwiz-license-cc-by-sa-3.0-text',
 			'msgExplain' => 'mwe-upwiz-source-ownwork-cc-by-sa-3.0-explain',
 			'icons' => [ 'cc-by', 'cc-sa' ],
 			'url' => '//creativecommons.org/licenses/by-sa/3.0/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-nc-sa-3.0' => [
+			'msg' => 'mwe-upwiz-license-cc-by-nc-sa-3.0-text',
+			'msgExplain' => 'mwe-upwiz-source-ownwork-cc-by-nc-sa-3.0-explain',
+			'icons' => [ 'cc-by', 'cc-nc', 'cc-sa' ],
+			'url' => '//creativecommons.org/licenses/by-nc-sa/3.0/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-nc-3.0' => [
+			'msg' => 'mwe-upwiz-license-cc-by-nc-3.0-text',
+			'msgExplain' => 'mwe-upwiz-source-ownwork-cc-by-nc-3.0-explain',
+			'icons' => [ 'cc-by', 'cc-nc' ],
+			'url' => '//creativecommons.org/licenses/by-nc/3.0/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-nd-3.0' => [
+			'msg' => 'mwe-upwiz-license-cc-by-nd-3.0-text',
+			'msgExplain' => 'mwe-upwiz-source-ownwork-cc-by-nd-3.0-explain',
+			'icons' => [ 'cc-by', 'cc-nd' ],
+			'url' => '//creativecommons.org/licenses/by-nd/3.0/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-nc-nd-3.0' => [
+			'msg' => 'mwe-upwiz-license-cc-by-nc-nd-3.0-text',
+			'msgExplain' => 'mwe-upwiz-source-ownwork-cc-by-nc-nd-3.0-explain',
+			'icons' => [ 'cc-by', 'cc-nc', 'cc-nd' ],
+			'url' => '//creativecommons.org/licenses/by-nc-nd/3.0/',
 			'languageCodePrefix' => 'deed.',
 			'availableLanguages' => $uwCcAvailableLanguages
 		],
@@ -620,10 +684,19 @@ return [
 		'ownWork' => [
 			'type' => 'or',
 			'template' => 'self',
+			'defaults' => 'cc-by-nc-sa-4.0',
 			'licenses' => [
 				'cc-zero',
 				'cc-by-4.0',
 				'cc-by-sa-4.0',
+				'cc-by-nc-sa-4.0',
+				'cc-by-nc-4.0',
+				'cc-by-nd-4.0',
+				'cc-by-nc-nd-4.0',
+				'cc-by-nc-sa-3.0',
+				'cc-by-nc-3.0',
+				'cc-by-nd-3.0',
+				'cc-by-nc-nd-3.0',
 				'custom',
 			]
 		],
@@ -631,6 +704,7 @@ return [
 		// checkbox selection of all licenses
 		'thirdParty' => [
 			'type' => 'or',
+			'defaults' => 'cc-by-sa-4.0',
 			'licenseGroups' => [
 				[
 					'head' => 'mwe-upwiz-license-free-head',
@@ -645,6 +719,20 @@ return [
 						'cc-by-sa-2.5',
 						'custom',
 						'unknown',
+					]
+				],
+				[
+					'head' => 'mwe-upwiz-license-cc-head',
+					'subhead' => 'mwe-upwiz-license-cc-subhead',
+					'licenses' => [
+						'cc-by-nc-sa-4.0',
+						'cc-by-nc-4.0',
+						'cc-by-nd-4.0',
+						'cc-by-nc-nd-4.0',
+						'cc-by-nc-sa-3.0',
+						'cc-by-nc-3.0',
+						'cc-by-nd-3.0',
+						'cc-by-nc-nd-3.0',
 					]
 				],
 				[
@@ -825,7 +913,7 @@ return [
 
 	// Link to page containing a list of categories that the user can use for uploaded files.
 	// Shown on the Details stage, above the category selection field.
-	'allCategoriesLink' => 'https://commons.wikimedia.org/wiki/Commons:Categories',
+	'allCategoriesLink' => 'https://youshou.wiki/wiki/Help:%E5%88%86%E7%B1%BB',
 
 	// Title of page for alternative uploading form, e.g.:
 	//   'altUploadForm' => 'Special:Upload',
@@ -840,7 +928,7 @@ return [
 	'altUploadForm' => 'Special:Upload',
 
 	// Wiki page that lists alternative ways to upload
-	'alternativeUploadToolsPage' => 'Commons:Upload_tools',
+	'alternativeUploadToolsPage' => '',
 
 	// Wiki page for reporting issues with the blacklist
 	'blacklistIssuesPage' => '',
