@@ -665,6 +665,158 @@ return [
 			'msg' => 'mwe-upwiz-license-generic',
 			'msgExplain' => 'mwe-upwiz-source-ownwork-generic-explain',
 			'templates' => [ 'Generic' ]
+		],
+		'cc-by-sa-3.0-cn' => [
+			'msg' => 'mwe-upwiz-license-cc-by-sa-3.0-cn',
+			'templates' => [ 'cc-by-sa-3.0-cn' ],
+			'icons' => [ 'cc-by', 'cc-sa' ],
+			'url' => '//creativecommons.org/licenses/by-sa/3.0/cn/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-3.0-cn' => [
+			'msg' => 'mwe-upwiz-license-cc-by-3.0-cn',
+			'templates' => [ 'cc-by-3.0-cn' ],
+			'icons' => [ 'cc-by' ],
+			'url' => '//creativecommons.org/licenses/by/3.0/cn/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-sa-2.5-cn' => [
+			'msg' => 'mwe-upwiz-license-cc-by-sa-2.5-cn',
+			'templates' => [ 'cc-by-sa-2.5-cn' ],
+			'icons' => [ 'cc-by', 'cc-sa' ],
+			'url' => '//creativecommons.org/licenses/by-sa/2.5/cn/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'cc-by-2.5-cn' => [
+			'msg' => 'mwe-upwiz-license-cc-by-2.5-cn',
+			'templates' => [ 'cc-by-2.5-cn' ],
+			'icons' => [ 'cc-by' ],
+			'url' => '//creativecommons.org/licenses/by/2.5/cn/',
+			'languageCodePrefix' => 'deed.',
+			'availableLanguages' => $uwCcAvailableLanguages
+		],
+		'gplv3' => [
+			'msg' => 'mwe-upwiz-license-gplv3',
+			'templates' => [ 'GPLv3' ],
+			'url' => '//www.gnu.org/licenses/gpl-3.0.html'
+		],
+		'gplv2-or-later-version' => [
+			'msg' => 'mwe-upwiz-license-gplv2-or-later-version',
+			'templates' => [ 'LGPL' ],
+			'url' => '//www.gnu.org/licenses/licenses.html#GPL'
+		],
+		'gplv2' => [
+			'msg' => 'mwe-upwiz-license-gplv2',
+			'templates' => [ 'GPLv2' ],
+			'url' => '//www.gnu.org/licenses/old-licenses/gpl-2.0.html'
+		],
+		'lgplv3' => [
+			'msg' => 'mwe-upwiz-license-lgplv3',
+			'templates' => [ 'LGPL' ],
+			'url' => '//www.gnu.org/licenses/lgpl-3.0.html'
+		],
+		'lgplv2.1' => [
+			'msg' => 'mwe-upwiz-license-lgplv2.1',
+			'templates' => [ 'LGPLv2.1' ],
+			'url' => '//www.gnu.org/licenses/old-licenses/lgpl-2.1.html'
+		],
+		'lgplv2.1-or-later-version' => [
+			'msg' => 'mwe-upwiz-license-lgplv2.1-or-later-version',
+			'templates' => [ 'LGPL' ],
+			'url' => '//www.gnu.org/licenses/licenses.html#LGPL'
+		],
+		'lgplv2' => [
+			'msg' => 'mwe-upwiz-license-lgplv2',
+			'templates' => [ 'LGPLv2' ],
+			'url' => '//www.gnu.org/licenses/old-licenses/lgpl-2.0.html'
+		],
+		'gfdl+cc-by-sa-3.0' => [
+			'msg' => 'mwe-upwiz-license-gfdl+cc-by-sa-3.0',
+			'icons' => [ 'cc-by', 'cc-sa' ],
+			'templates' => [ 'GFDL', 'cc-by-sa-3.0' ]
+		],
+		'odbl' => [
+			'msg' => 'mwe-upwiz-license-odbl',
+			'templates' => [ 'ODbL' ],
+			'url' => '//opendatacommons.org/licenses/odbl/'
+		],
+		'copyrighted-free-use' => [
+			'msg' => 'mwe-upwiz-license-copyrighted-free-use',
+			'templates' => ['Copyrighted free use'],
+		],
+		'pd-prc-exempt' => [
+			'msg' => 'mwe-upwiz-license-pd-prc-exempt',
+			'templates' => [ 'PD-PRC-exempt' ],
+			'url' => '//flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3NTJiN2Q0MzAxNzVlNDc2NmJhYjE1NTc'
+		],
+		'pd-prc' => [
+			'msg' => 'mwe-upwiz-license-pd-prc',
+			'templates' => [ 'PD-PRC' ],
+			'url' => 'https://flk.npc.gov.cn/detail2.html?ZmY4MDgwODE3NTJiN2Q0MzAxNzVlNDc2NmJhYjE1NTc'
+		],
+		'pd-prc-1992' => [
+			'msg' => 'mwe-upwiz-license-pd-prc-1992',
+			'templates' => [ 'PD-PRC-1992' ],
+			'url' => 'https://www.ncac.gov.cn/chinacopyright/contents/12230/346374.shtml'
+		],
+		'pd-prc-foreign' => [
+			'msg' => 'mwe-upwiz-license-pd-prc-foreign',
+			'templates' => [ 'PD-PRC-foreign' ],
+			'url' => 'https://www.ncac.gov.cn/chinacopyright/contents/12230/346374.shtml'
+		],
+		'prc-standardmap' => [
+			'msg' => 'mwe-upwiz-license-prc-standardmap',
+			'templates' => [ 'PRC-StandardMap' ],
+			'url' => 'https://www.gov.cn/zhengce/content/2015-12/14/content_10403.htm'
+		],
+		'hongkong-factsheets' => [
+			'msg' => 'mwe-upwiz-license-hongkong-factsheets',
+			'templates' => [ 'Hong Kong Fact Sheets' ],
+			'url' => 'https://www.gov.hk/sc/about/abouthk/factsheets/index.htm'
+		],
+		'pd-macau-gov' => [
+			'msg' => 'mwe-upwiz-license-macau-gov',
+			'templates' => [ 'PD-MacauGov' ],
+			'url' => 'https://bo.io.gov.mo/bo/i/99/33/declei43_cn.asp'
+		],
+		'non-free-mark' => [
+			'msg' => 'mwe-upwiz-license-non-free-mark',
+			'templates' => [ 'Non-free mark' ]
+		],
+		'non-free-cover' => [
+			'msg' => 'mwe-upwiz-license-non-free-cover',
+			'templates' => [ 'Non-free cover' ]
+		],
+		'non-free-art' => [
+			'msg' => 'mwe-upwiz-license-non-free-art',
+			'templates' => [ 'Non-free art' ]
+		],
+		'non-free-poster' => [
+			'msg' => 'mwe-upwiz-license-non-free-poster',
+			'templates' => [ 'Non-free poster' ]
+		],
+		'non-free-historical-image' => [
+			'msg' => 'mwe-upwiz-license-non-free-historical-image',
+			'templates' => [ 'Non-free historical image' ]
+		],
+		'non-free-portrait' => [
+			'msg' => 'mwe-upwiz-license-non-free-portrait',
+			'templates' => [ 'Non-free portrait' ]
+		],
+		'non-free-screenshot' => [
+			'msg' => 'mwe-upwiz-license-non-free-screenshot',
+			'templates' => [ 'Non-free screenshot' ]
+		],
+		'non-free-record' => [
+			'msg' => 'mwe-upwiz-license-non-free-record',
+			'templates' => [ 'Non-free record' ]
+		],
+		'non-free-page' => [
+			'msg' => 'mwe-upwiz-license-non-free-page',
+			'templates' => [ 'Non-free page' ]
 		]
 	],
 
@@ -683,17 +835,27 @@ return [
 			'template' => 'self',
 			'defaults' => 'cc-by-nc-sa-4.0',
 			'licenses' => [
-				'cc-zero',
-				'cc-by-4.0',
 				'cc-by-sa-4.0',
 				'cc-by-nc-sa-4.0',
+				'cc-by-4.0',
 				'cc-by-nc-4.0',
 				'cc-by-nd-4.0',
 				'cc-by-nc-nd-4.0',
+				'cc-by-sa-3.0',
+				'cc-by-sa-3.0-cn',
 				'cc-by-nc-sa-3.0',
+				'cc-by-3.0',
+				'cc-by-3.0-cn',
 				'cc-by-nc-3.0',
 				'cc-by-nd-3.0',
 				'cc-by-nc-nd-3.0',
+				'cc-by-sa-2.5',
+				'cc-by-sa-2.5-cn',
+				'cc-by-2.5',
+				'cc-by-2.5-cn',
+				'cc-by-sa-2.0',
+				'cc-by-2.0',
+				'cc-zero',
 				'custom',
 			]
 		],
@@ -714,6 +876,8 @@ return [
 						'cc-by-sa-4.0',
 						'cc-by-sa-3.0',
 						'cc-by-sa-2.5',
+						'cc-by-sa-2.0',
+						'cc-by-2.0',
 						'custom',
 						'unknown',
 					]
@@ -730,6 +894,10 @@ return [
 						'cc-by-nc-3.0',
 						'cc-by-nd-3.0',
 						'cc-by-nc-nd-3.0',
+						'cc-by-sa-3.0-cn',
+						'cc-by-3.0-cn',
+						'cc-by-sa-2.5-cn',
+						'cc-by-2.5-cn',
 					]
 				],
 				[
@@ -771,6 +939,64 @@ return [
 						'vrt-cc-by-4.0',
 						'vrt-cc-by-sa-4.0',
 						'vrt-custom',
+					]
+				],
+				[
+					'head' => 'mwe-upwiz-license-other-free-head',
+					'subhead' => 'mwe-upwiz-license-other-free-subhead',
+					'licenses' => [
+						'fal',
+						'gplv3',
+						'gplv2-or-later-version',
+						'gplv2',
+						'lgplv3',
+						'lgplv2.1',
+						'lgplv2.1-or-later-version',
+						'lgplv2',
+						'gfdl',
+						'gfdl+cc-by-sa-3.0',
+						'odbl',
+						'attribution',
+						'copyrighted-free-use',
+					]
+				],
+				[
+					'head' => 'mwe-upwiz-license-public-domain-head',
+					'subhead' => 'mwe-upwiz-license-public-domain-subhead',
+					'licenses' => [
+						'pd-art',
+						'pd-old-100',
+						'pd-old',
+						'pd-prc',
+						'pd-prc-1992',
+						'pd-prc-foreign',
+						'pd-textlogo',
+						'pd-ineligible',
+						'pd-us-generic',
+					]
+				],
+				[
+					'head' => 'mwe-upwiz-license-cngov-head',
+					'licenses' => [
+						'pd-prc-exempt',
+						'prc-standardmap',
+						'hongkong-factsheets',
+						'pd-macau-gov',
+					]
+				],
+				[
+					'head' => 'mwe-upwiz-license-non-free-head',
+					'subhead' => 'mwe-upwiz-license-non-free-subhead',
+					'licenses' => [
+						'non-free-mark',
+						'non-free-cover',
+						'non-free-art',
+						'non-free-poster',
+						'non-free-historical-image',
+						'non-free-portrait',
+						'non-free-screenshot',
+						'non-free-record',
+						'non-free-page',
 					]
 				],
 				[
