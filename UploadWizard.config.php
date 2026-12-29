@@ -198,17 +198,17 @@ return [
 	// Empty array if we want to skip
 	'tutorial' => [
 		// Set to true to skip the tutorial
-		'skip' => false,
+		'skip' => true,
 
-		// Name of the tutorial on Wikimedia Commons. The $1 is replaced with the language desired.
-		'template' => 'Licensing_tutorial_$1.svg',
+		// Name of the tutorial. The $1 is replaced with the language desired.
+		'template' => 'License_Guide_($1).svg',
 
 		// The width we want to scale the tutorial to, for our interface.
 		'width' => 720,
 
 		// Imagemap coordinates of the "helpdesk" button at the bottom, which is supposed to be clickable.
 		// Empty string or false to not have an imagemap linked to the helpdesk.
-		'helpdeskCoords' => '27, 1319, 691, 1384',
+		'helpdeskCoords' => '',
 	],
 
 	// Tracking categories for various scenarios
